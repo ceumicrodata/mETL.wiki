@@ -54,7 +54,7 @@ owner
 
 === Extending mETL with custom code ===
 
-Can I extend some things with custom code? (I need to load some data from an additional REST servive that I need to merge into my data, but very likely cannot load it in advance. And I might have some other complex transforms where I will want to plugin my custom code, and in the config file want just to define that a field should be thrown into that custom code and the resulkt being used.
+Can I extend some things with custom code? (I need to load some data from an additional REST service that I need to merge into my data, but very likely cannot load it in advance. And I might have some other complex transforms where I will want to plugin my custom code, and in the config file want just to define that a field should be thrown into that custom code and the resulkt being used.
 * yes, you can! ;) there's and example in the documentation pdf - search: "transform: tests.test_source.convertToRomanNumber - seems to require usage of "tarr" somehow. Details need to be found out still, though
  
 
